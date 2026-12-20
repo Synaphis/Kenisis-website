@@ -24,7 +24,7 @@ export default function PrivacyPage() {
     </section>
     <section>
       <h2>Contact</h2>
-      <p>Kinesis currently has no public contact email or contact form. The project operates across Delaware, USA and Pakistan. Visit the <Link href="/contact">Contact page</Link> for the current contact status.</p>
+      <p>For questions about this notice or the website’s information practices, email <a href="mailto:info@kinesislaboratories.com">info@kinesislaboratories.com</a>. Kinesis operates from separate locations in Lahore, Pakistan and Delaware, USA. See the <Link href="/contact">Contact page</Link>.</p>
     </section>
     <p className="legal-note">Kinesis is an unincorporated project. This page describes the current website and should be updated if data collection, hosting, analytics, or registration features change.</p>
   </LegalPageFrame>;

@@ -18,13 +18,17 @@ export function SiteFooter() {
 
       <div className="site-footer-meta">
         <div className="site-footer-group">
-          <span className="site-footer-label">OPERATING TERRITORIES</span>
-          <p>Delaware, USA<br/>Pakistan</p>
+          <span className="site-footer-label">LOCATIONS</span>
+          <p>Lahore, Pakistan<br/>Delaware, USA</p>
         </div>
         <nav className="site-footer-group" aria-label="Company pages">
           <span className="site-footer-label">INFORMATION</span>
           {pages.map((page) => <Link key={page.href} href={page.href}>{page.label}</Link>)}
         </nav>
+        <div className="site-footer-group">
+          <span className="site-footer-label">CONTACT</span>
+          <a href="mailto:info@kinesislaboratories.com">info@kinesislaboratories.com</a>
+        </div>
         <div className="site-footer-group">
           <span className="site-footer-label">EARLY ACCESS</span>
           <Link href="/#chapter-9">In development <span aria-hidden="true">↗</span></Link>

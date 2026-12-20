@@ -27,7 +27,7 @@ export default function TermsPage() {
     </section>
     <section>
       <h2>Contact</h2>
-      <p>Kinesis does not yet publish a contact email or provide a contact form. See the <Link href="/contact">Contact page</Link> for the current status.</p>
+      <p>For questions about these terms, email <a href="mailto:info@kinesislaboratories.com">info@kinesislaboratories.com</a>. Kinesis operates from separate locations in Lahore, Pakistan and Delaware, USA. See the <Link href="/contact">Contact page</Link>.</p>
     </section>
     <p className="legal-note">These are general website terms for the current informational site. They do not select a governing law or describe terms for a future product or service.</p>
   </LegalPageFrame>;

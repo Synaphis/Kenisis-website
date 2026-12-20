@@ -12,13 +12,18 @@ export default function ContactPage() {
       <span className="contact-status-light" aria-hidden="true"/>
       <div>
         <h2>Early access is in development</h2>
-        <p>There is no public contact email or contact form yet. We’ll add a direct contact channel here when one is available.</p>
+        <p>For general inquiries, reach the Kinesis team by email.</p>
       </div>
     </section>
     <section>
-      <h2>Operating territories</h2>
-      <p>Delaware, USA<br/>Pakistan</p>
-      <p className="legal-note">Kinesis is currently unincorporated. These are operating territories, not a mailing address.</p>
+      <h2>Contact</h2>
+      <p><a href="mailto:info@kinesislaboratories.com">info@kinesislaboratories.com</a></p>
+    </section>
+    <section>
+      <h2>Locations</h2>
+      <p>Lahore, Pakistan</p>
+      <p>Delaware, USA</p>
+      <p className="legal-note">Kinesis is currently unincorporated. These are separate operating locations, not mailing addresses.</p>
     </section>
     <Link className="legal-cta" href="/#chapter-9">View Early Access status <span aria-hidden="true">↗</span></Link>
   </LegalPageFrame>;
