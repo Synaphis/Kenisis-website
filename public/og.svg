@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#08090b"/><path d="M0 460H1200M0 520H1200M950 0V630M1010 0V630" stroke="#20272d"/><circle cx="935" cy="315" r="230" fill="none" stroke="#26353b"/><circle cx="935" cy="315" r="170" fill="none" stroke="#34464d"/><text x="86" y="185" fill="#a9e0e9" font-family="Arial" font-size="20" letter-spacing="5">KINESIS / PHYSICAL INTELLIGENCE</text><text x="86" y="300" fill="#f4f5f6" font-family="Arial" font-size="58">Building the foundations</text><text x="86" y="370" fill="#a9e0e9" font-family="Arial" font-size="58">for humanoid intelligence.</text><text x="88" y="550" fill="#929ba0" font-family="Arial" font-size="15" letter-spacing="4">COMING SOON — TRAINING INTELLIGENCE FOR THE PHYSICAL WORLD</text><text x="876" y="343" fill="#f4f5f6" font-family="Arial" font-size="80">K</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Kinesis — Training infrastructure for humanoid robots</title>
+  <desc id="desc">A technical drawing inspired identity on warm engineering paper.</desc>
+  <defs>
+    <pattern id="small-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3d3932" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <pattern id="grid" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V160" fill="none" stroke="#3d3932" stroke-opacity=".1" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f6f3eb"/>
+      <stop offset="1" stop-color="#e9e3d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#wash)"/>
+  <rect width="1200" height="630" fill="url(#small-grid)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="20" y="20" width="1160" height="590" fill="none" stroke="#292721" stroke-opacity=".28"/>
+  <g stroke="#bd542e" stroke-width="2">
+    <path d="M20 40V20h20M1160 20h20v20M20 590v20h20M1160 610h20v-20"/>
+  </g>
+  <g transform="translate(82 72)" fill="none" stroke="#bd542e" stroke-width="4">
+    <path d="M0 21V0h21M51 0h21v21M72 51v21H51M21 72H0V51"/>
+  </g>
+  <text x="174" y="126" fill="#302d27" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-2">Kinesis</text>
+  <text x="83" y="203" fill="#bd542e" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4">PHYSICAL INTELLIGENCE / FIELD NOTES 01</text>
+  <text x="83" y="307" fill="#282620" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="600" letter-spacing="-2">Robots learn from</text>
+  <text x="83" y="371" fill="#282620" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="600" letter-spacing="-2">the world.</text>
+  <text x="86" y="426" fill="#6d665b" font-family="Arial, Helvetica, sans-serif" font-size="22">Training infrastructure for humanoid robots.</text>
+  <g transform="translate(858 73)" fill="none" stroke="#2d2a24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M139 28 248 72 264 108 239 131 219 236 189 309 170 385 112 398 87 382 97 306 75 229 53 151 25 119 36 84Z" stroke-width="3"/>
+    <path d="m64 132 104-45 45 16-23 26-81 37-16 67M104 231l104-36M96 302l101 9M119 386l51-1M49 119l-24 50 28 13M219 237l35 17 16 35M106 165l18 57-27 9M164 104l-8 42 35 39" stroke-width="2"/>
+    <circle cx="169" cy="90" r="30" stroke-width="3"/>
+    <circle cx="97" cy="232" r="24" stroke-width="3"/>
+    <circle cx="198" cy="311" r="23" stroke-width="3"/>
+    <path d="m106 165 56-61M98 255l13 51M198 334l-27 51" stroke="#bd542e" stroke-width="3"/>
+    <circle cx="162" cy="104" r="4" fill="#bd542e" stroke="none"/>
+    <circle cx="111" cy="306" r="4" fill="#bd542e" stroke="none"/>
+  </g>
+  <g fill="#71695d" font-family="monospace" font-size="12" letter-spacing="2">
+    <text x="83" y="557">KINEMATICS</text><text x="258" y="557">/</text><text x="280" y="557">TELEMETRY</text><text x="470" y="557">/</text><text x="492" y="557">DEPLOYMENT</text>
+    <text x="1040" y="556">KNS—001</text>
+  </g>
+  <path d="M83 532H1117" stroke="#292721" stroke-opacity=".3"/>
+</svg>
