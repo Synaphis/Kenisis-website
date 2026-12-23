@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { BrandMark } from './BrandMark';
 
 const pages = [
   { href: '/privacy', label: 'Privacy' },
@@ -11,7 +12,7 @@ export function SiteFooter() {
     <div className="site-footer-top">
       <div className="site-footer-brand-block">
         <Link className="site-footer-brand" href="/" aria-label="Kinesis home">
-          <span className="brand-glyph" aria-hidden="true"><i/></span>kinesis
+          <BrandMark className="brand-glyph"/>kinesis
         </Link>
         <p>Training infrastructure for humanoid robots.</p>
       </div>

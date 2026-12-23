@@ -17,23 +17,12 @@ export default function AppleIcon() {
           borderRadius: 36,
         }}
       >
-        <div
-          style={{
-            width: 88,
-            height: 88,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            border: '8px solid #bd542e',
-            color: '#bd542e',
-            fontSize: 58,
-            fontWeight: 700,
-            fontFamily: 'Arial',
-            lineHeight: 1,
-          }}
-        >
-          K
-        </div>
+        <svg width="104" height="104" viewBox="0 0 64 64" fill="none">
+          <path d="M11 23V11h12M41 11h12v12M53 41v12H41M23 53H11V41" stroke="#bd542e" strokeWidth="4" strokeLinecap="square" />
+          <path d="M23 41 41 23" stroke="#292721" strokeWidth="3.5" />
+          <circle cx="23" cy="41" r="3.5" fill="#bd542e" />
+          <circle cx="41" cy="23" r="3.5" fill="#bd542e" />
+        </svg>
       </div>
     ),
     size,

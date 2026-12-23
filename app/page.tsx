@@ -5,6 +5,7 @@ import { ArrowDown, ArrowRight } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useExperienceStore } from '../stores/experience';
 import { ChapterArtwork } from '../components/scene/TechnicalIllustrations';
+import { BrandMark } from '../components/BrandMark';
 
 const chapterNames = ['The physical world','The void','Human activity becomes data','The learning loop','The humanoid learns','Evaluate and deploy','The loop closes','The vision','Early access'];
 const sources = [
@@ -52,7 +53,7 @@ export default function Home() {
   return <main className="story-shell">
     <div className="story-progress" style={{ transform: `scaleX(${progress})` }}/>
     <header className="story-nav">
-      <a className="brand" href="#chapter-1" aria-label="Kinesis, return to chapter one"><span className="brand-glyph" aria-hidden="true"><i/></span>kinesis</a>
+      <a className="brand" href="#chapter-1" aria-label="Kinesis, return to chapter one"><BrandMark className="brand-glyph"/>kinesis</a>
       <div className="chapter-indicator" aria-live="polite"><span>{String(currentIndex + 1).padStart(2, '0')}</span><span className="chapter-rule"/><span>09</span><small>{chapterNames[currentIndex].toUpperCase()}</small></div>
       <a className="access-pill" href="#chapter-9">EARLY ACCESS</a>
     </header>

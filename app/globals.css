@@ -75,9 +75,7 @@ button { font: inherit; }
   backdrop-filter: blur(12px);
 }
 .brand { display: inline-flex; justify-self: start; align-items: center; gap: 9px; font-size: 20px; font-weight: 700; letter-spacing: -.075em; }
-.brand-glyph { position: relative; width: 18px; height: 18px; border: 2px solid var(--accent); }
-.brand-glyph:before { content: ''; position: absolute; inset: 3px; border-top: 1px solid var(--accent); border-right: 1px solid var(--accent); transform: rotate(18deg); }
-.brand-glyph i { position: absolute; right: -2px; bottom: -2px; width: 5px; height: 5px; background: var(--accent); }
+.brand-glyph { display: block; flex: 0 0 auto; width: 24px; height: 24px; color: var(--accent); }
 .chapter-indicator { display: flex; align-items: center; gap: 8px; white-space: nowrap; font: 9px 'SFMono-Regular', Consolas, monospace; color: var(--muted); }
 .chapter-indicator>span:first-child { color: var(--accent); }
 .chapter-rule { width: 28px; height: 1px; background: #aaa397; }
@@ -172,7 +170,7 @@ button { font: inherit; }
 .site-footer-top { display: flex; justify-content: space-between; gap: 56px; padding-bottom: 50px; }
 .site-footer-brand-block { min-width: 210px; }
 .site-footer-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--accent); font-size: 28px; font-weight: 700; letter-spacing: -.08em; }
-.site-footer-brand .brand-glyph { width: 22px; height: 22px; }
+.site-footer-brand .brand-glyph { width: 30px; height: 30px; }
 .site-footer-brand-block>p { max-width: 250px; margin: 16px 0 0; color: #5e5a53; font-size: 13px; line-height: 1.6; }
 .site-footer-meta { display: grid; grid-template-columns: repeat(4, minmax(110px, 1fr)); gap: clamp(20px, 3vw, 44px); }
 .site-footer-group { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; color: var(--ink); font-size: 12px; }
@@ -221,7 +219,7 @@ button { font: inherit; }
   html { scroll-padding-top: 60px; }
   .story-nav { height: 56px; gap: 8px; padding: 0 16px; }
   .brand { font-size: 16px; }
-  .brand-glyph { width: 15px; height: 15px; }
+  .brand-glyph { width: 20px; height: 20px; }
   .chapter-indicator { gap: 5px; font-size: 8px; }
   .chapter-indicator small { display: none; }
   .chapter-rule { width: 17px; }

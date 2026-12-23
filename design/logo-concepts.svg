@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+  <title id="title">Kinesis abstract logo concepts</title>
+  <desc id="desc">Four vector logo explorations: kinetic aperture, articulated K, motion trace, and torque mark.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#39362f" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <pattern id="major" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V160" fill="none" stroke="#39362f" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .heading { font: 600 44px Arial, sans-serif; letter-spacing: -1.5px; fill: #292721; }
+      .meta { font: 12px monospace; letter-spacing: 3px; fill: #7c7569; }
+      .label { font: 13px monospace; letter-spacing: 2px; fill: #bd542e; }
+      .name { font: 500 21px Arial, sans-serif; letter-spacing: -.4px; fill: #292721; }
+      .note { font: 13px Arial, sans-serif; fill: #716b61; }
+      .rule { stroke: #292721; stroke-opacity: .18; }
+      .ink { stroke: #292721; }
+      .orange { stroke: #bd542e; }
+    </style>
+  </defs>
+  <rect width="1440" height="980" fill="#f0ede5"/>
+  <rect width="1440" height="980" fill="url(#grid)"/>
+  <rect width="1440" height="980" fill="url(#major)"/>
+  <rect x="20" y="20" width="1400" height="940" fill="none" stroke="#292721" stroke-opacity=".25"/>
+  <path d="M20 42V20h22M1398 20h22v22M20 938v22h22M1398 960h22v-22" fill="none" stroke="#bd542e" stroke-width="2"/>
+
+  <text x="72" y="93" class="meta">KINESIS / IDENTITY STUDY 01</text>
+  <text x="72" y="156" class="heading">Abstract mark explorations</text>
+  <text x="72" y="190" class="note">Four ways to express sensing, movement, and physical intelligence.</text>
+  <text x="1325" y="92" class="meta" text-anchor="end">FORM / 01—04</text>
+  <path d="M72 222H1368" class="rule"/>
+
+  <g transform="translate(72 254)">
+    <rect width="628" height="300" rx="3" fill="#f7f4ed" fill-opacity=".72" stroke="#292721" stroke-opacity=".18"/>
+    <text x="26" y="38" class="label">01 / OPEN FRAME</text>
+    <g transform="translate(75 54) scale(.82)" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M26 63V26h37M135 26h37v37M172 135v37h-37M63 172H26v-37" stroke="#bd542e" stroke-width="9"/>
+      <path d="M63 135 135 63" stroke="#292721" stroke-width="7"/>
+      <circle cx="63" cy="135" r="8" fill="#bd542e" stroke="none"/>
+      <circle cx="135" cy="63" r="8" fill="#bd542e" stroke="none"/>
+    </g>
+    <g transform="translate(312 124)">
+      <path d="M20 34V20h14M82 20h14v14M96 82v14H82M34 96H20V82" fill="none" stroke="#bd542e" stroke-width="4"/>
+      <path d="M34 82 82 34" fill="none" stroke="#292721" stroke-width="3"/>
+      <circle cx="34" cy="82" r="4" fill="#bd542e"/><circle cx="82" cy="34" r="4" fill="#bd542e"/>
+      <text x="116" y="59" class="name">Kinesis</text>
+    </g>
+    <text x="26" y="244" class="name">Kinetic aperture</text>
+    <text x="26" y="270" class="note">A path crosses an open frame: input becomes action.</text>
+  </g>
+
+  <g transform="translate(740 254)">
+    <rect width="628" height="300" rx="3" fill="#f7f4ed" fill-opacity=".72" stroke="#292721" stroke-opacity=".18"/>
+    <text x="26" y="38" class="label">02 / LINKED JOINTS</text>
+    <g transform="translate(66 63)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M43 29v133M43 96l96-67M43 96l96 66" stroke="#292721" stroke-width="10"/>
+      <path d="M139 29v133" stroke="#bd542e" stroke-width="10"/>
+      <circle cx="43" cy="96" r="17" fill="#f0ede5" stroke="#bd542e" stroke-width="8"/>
+      <circle cx="139" cy="29" r="8" fill="#bd542e" stroke="none"/>
+      <circle cx="139" cy="162" r="8" fill="#bd542e" stroke="none"/>
+    </g>
+    <g transform="translate(310 124)">
+      <path d="M20 20v86M20 63l63-43M20 63l63 43" fill="none" stroke="#292721" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="20" cy="63" r="8" fill="#f0ede5" stroke="#bd542e" stroke-width="4"/>
+      <text x="102" y="72" class="name">Kinesis</text>
+    </g>
+    <text x="26" y="244" class="name">Articulated K</text>
+    <text x="26" y="270" class="note">A letterform built from arms, links, and a pivot.</text>
+  </g>
+
+  <g transform="translate(72 586)">
+    <rect width="628" height="300" rx="3" fill="#f7f4ed" fill-opacity=".72" stroke="#292721" stroke-opacity=".18"/>
+    <text x="26" y="38" class="label">03 / RECORDED PATH</text>
+    <g transform="translate(46 62)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 129c31 0 32-82 72-82 25 0 17 56 42 56 19 0 23-34 48-34" stroke="#292721" stroke-width="8"/>
+      <path d="M128 103c19 0 23-34 48-34" stroke="#bd542e" stroke-width="8"/>
+      <circle cx="23" cy="129" r="7" fill="#bd542e" stroke="none"/>
+      <circle cx="185" cy="69" r="7" fill="#bd542e" stroke="none"/>
+      <path d="m168 55 17 14-17 14" stroke="#bd542e" stroke-width="5"/>
+    </g>
+    <g transform="translate(312 124)">
+      <path d="M20 82c18 0 19-48 42-48 14 0 10 33 24 33 11 0 13-20 28-20" fill="none" stroke="#292721" stroke-width="4" stroke-linecap="round"/>
+      <path d="M86 67c11 0 13-20 28-20" fill="none" stroke="#bd542e" stroke-width="4" stroke-linecap="round"/>
+      <path d="m106 39 8 8-8 8" fill="none" stroke="#bd542e" stroke-width="3"/>
+      <circle cx="20" cy="82" r="4" fill="#bd542e"/><circle cx="114" cy="47" r="4" fill="#bd542e"/>
+      <text x="140" y="59" class="name">Kinesis</text>
+    </g>
+    <text x="26" y="244" class="name">Motion trace</text>
+    <text x="26" y="270" class="note">One continuous path records movement through space.</text>
+  </g>
+
+  <g transform="translate(740 586)">
+    <rect width="628" height="300" rx="3" fill="#f7f4ed" fill-opacity=".72" stroke="#292721" stroke-opacity=".18"/>
+    <text x="26" y="38" class="label">04 / ROTATION + FORCE</text>
+    <g transform="translate(70 61)" fill="none" stroke-linecap="round">
+      <circle cx="92" cy="94" r="56" stroke="#292721" stroke-width="8" stroke-dasharray="255 98" transform="rotate(-38 92 94)"/>
+      <circle cx="92" cy="94" r="36" stroke="#bd542e" stroke-width="8" stroke-dasharray="126 100" transform="rotate(30 92 94)"/>
+      <circle cx="92" cy="94" r="12" fill="#bd542e" stroke="none"/>
+      <path d="m148 48 8 22-23-3M46 145l-9-22 23 4" stroke="#292721" stroke-width="5"/>
+    </g>
+    <g transform="translate(310 124)">
+      <circle cx="58" cy="63" r="34" fill="none" stroke="#292721" stroke-width="5" stroke-dasharray="152 65" transform="rotate(-38 58 63)"/>
+      <circle cx="58" cy="63" r="21" fill="none" stroke="#bd542e" stroke-width="5" stroke-dasharray="75 58" transform="rotate(30 58 63)"/>
+      <circle cx="58" cy="63" r="7" fill="#bd542e"/>
+      <text x="112" y="72" class="name">Kinesis</text>
+    </g>
+    <text x="26" y="244" class="name">Torque mark</text>
+    <text x="26" y="270" class="note">Offset arcs circle a pivot to suggest controlled force.</text>
+  </g>
+
+  <path d="M72 918H1368" class="rule"/>
+  <text x="72" y="946" class="meta">KINESIS / ABSTRACT IDENTITY</text>
+  <text x="1368" y="946" class="meta" text-anchor="end">CONCEPTS / 01—04</text>
+</svg>
